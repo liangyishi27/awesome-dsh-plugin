@@ -1,0 +1,6 @@
+url: https://github.com/liangyishi27/dsh-progressive-tool
+name: liangyishi27/dsh-progressive-tool
+category: tools
+description:
+  en: 'Progressive tool disclosure: keeps a small core of tools directly callable and defers the rest behind search, inspect and invoke, reducing per-request tool schema size from about 65 KB to 29 KB.'
+  zh: '渐进式工具披露：核心工具保持直接调用，长尾工具经搜索、查看、调用访问，将每请求工具 schema 从约 65 KB 降到 29 KB。'
